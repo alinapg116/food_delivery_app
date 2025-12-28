@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:food_delivery_app/components/my_drawer.dart';
-import 'package:food_delivery_app/components/my_silver_app_bar.dart';
-import 'package:food_delivery_app/components/my_tab_bar.dart';
+import 'package:food_delivery_app/widgets/my_drawer.dart';
+import 'package:food_delivery_app/widgets/my_silver_app_bar.dart';
+import 'package:food_delivery_app/widgets/my_tab_bar.dart';
 import 'package:food_delivery_app/models/food.dart';
 import 'package:food_delivery_app/models/restaurant.dart';
 import 'package:food_delivery_app/pages/food_page.dart';
@@ -39,7 +39,7 @@ class _HomePageState extends State<HomePage>
               title: const Text('Ваша локация'),
               content: TextField(
                 controller: textController,
-                decoration: InputDecoration(hintText: 'Найти адресс'),
+                decoration: const InputDecoration(hintText: 'Найти адресс'),
               ),
               actions: [
                 MaterialButton(
